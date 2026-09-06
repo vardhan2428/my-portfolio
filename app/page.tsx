@@ -5,6 +5,7 @@ import {
   Cloud,
   Code2,
   Database,
+  Download,
   Github,
   GraduationCap,
   Linkedin,
@@ -111,10 +112,27 @@ export default function Home() {
             <a href="#contact" className="transition hover:text-white">
               Contact
             </a>
+
+            <a
+              href="/Vardhan Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition hover:text-white"
+            >
+              View Resume
+            </a>
           </div>
 
           {/* Right side */}
           <div className="flex items-center gap-3">
+            <a
+              href="/Vardhan Resume.pdf"
+              download
+              className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-300 transition hover:bg-white/10 hover:text-white"
+            >
+              <Download className="w-4 h-4"/>
+            </a>
+
             <ThemeToggle />
 
             <a
